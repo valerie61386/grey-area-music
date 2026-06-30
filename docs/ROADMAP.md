@@ -8,19 +8,22 @@ This document defines the phased roadmap for delivering the Grey Area Records we
 
 - Overview
 - Phase 0: Foundation
-- Phase 1: Homepage
-- Phase 2: Artist CMS
-- Phase 3: Artist Pages
-- Phase 4: Releases
-- Phase 5: Team
-- Phase 6: About
-- Phase 7: Contact
-- Phase 8: SEO
-- Phase 9: Launch
+- Phase 1: Design System
+- Phase 2: Homepage
+- Phase 3: Artist CMS
+- Phase 4: Artist Pages
+- Phase 5: Releases
+- Phase 6: Team
+- Phase 7: About
+- Phase 8: Contact
+- Phase 9: SEO
+- Phase 10: Launch
 
 ## Overview
 
 The roadmap is designed to move the project from technical foundation through public launch in a controlled sequence. Each phase should be completed and reviewed before the next major phase begins.
+
+The next milestone after Foundation is Design System. Homepage implementation should not begin until the Design System milestone is complete enough to guide UI work.
 
 The roadmap assumes the approved technology stack, website structure, design direction, and development philosophy documented in `docs/DECISIONS.md`.
 
@@ -39,18 +42,17 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Tailwind configuration.
 - Framer Motion installed and available.
 - Base folder structure aligned with `docs/ARCHITECTURE.md`.
-- Initial layout, global styles, and project configuration.
 - Environment variable structure.
 - Supabase project preparation.
 - GitHub and Vercel project connection plan.
 
 ### Completion Criteria
 
-- The application runs locally without errors.
-- TypeScript and linting are configured.
+- The foundation scaffold exists without application UI.
+- TypeScript and linting configuration files are present.
 - The folder structure matches the approved architecture.
 - No unapproved routes or features are introduced.
-- The project can be deployed to a Vercel preview environment.
+- No homepage, routes, layouts, or React components have been implemented.
 
 ### Future Improvements
 
@@ -58,12 +60,47 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add CI checks for pull requests.
 - Add visual regression testing once core pages exist.
 
-## Phase 1: Homepage
+## Phase 1: Design System
+
+### Objectives
+
+- Define the approved design system before UI implementation begins.
+- Convert the approved dark cinematic, minimal, artist-first direction into reusable design rules.
+- Establish enough visual guidance to prevent ad hoc page design during implementation.
+
+### Deliverables
+
+- Typography documentation.
+- Colors documentation.
+- Spacing documentation.
+- Layout primitives documentation.
+- Border radius documentation.
+- Container widths documentation.
+- Animation timing documentation.
+- Shadows documentation.
+- Transitions documentation.
+- Accessibility documentation.
+
+### Completion Criteria
+
+- Required design system categories are documented in `docs/DESIGN_SYSTEM.md`.
+- Unresolved values are clearly marked before UI work begins.
+- Design system guidance aligns with the approved homepage mockup and project decisions.
+- The design system remains documentation-only at this phase.
+- No application UI or React components are created as part of this milestone.
+
+### Future Improvements
+
+- Add component usage guidelines after UI components are approved.
+- Add design tokens once final values are approved.
+- Add visual examples after implementation begins.
+
+## Phase 2: Homepage
 
 ### Objectives
 
 - Build the approved homepage experience.
-- Establish the primary visual direction of the website.
+- Establish the primary visual direction of the website in implementation.
 - Create reusable patterns that can support later pages.
 
 ### Deliverables
@@ -89,7 +126,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add enhanced editorial modules.
 - Add personalization or campaign-specific homepage variants if needed.
 
-## Phase 2: Artist CMS
+## Phase 3: Artist CMS
 
 ### Objectives
 
@@ -121,7 +158,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add draft and publishing states.
 - Add richer artist metadata for press and SEO.
 
-## Phase 3: Artist Pages
+## Phase 4: Artist Pages
 
 ### Objectives
 
@@ -153,7 +190,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add artist discography relationships.
 - Add tour date relationships when approved.
 
-## Phase 4: Releases
+## Phase 5: Releases
 
 ### Objectives
 
@@ -185,7 +222,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add credits, lyrics, videos, and related artists.
 - Add filtering by artist, year, or release type.
 
-## Phase 5: Team
+## Phase 6: Team
 
 ### Objectives
 
@@ -215,7 +252,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add press or professional links.
 - Add department grouping as the organization grows.
 
-## Phase 6: About
+## Phase 7: About
 
 ### Objectives
 
@@ -245,7 +282,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add founder or company story modules.
 - Add press mentions or selected achievements.
 
-## Phase 7: Contact
+## Phase 8: Contact
 
 ### Objectives
 
@@ -276,7 +313,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add inquiry tracking.
 - Add separate press, booking, or artist submission workflows.
 
-## Phase 8: SEO
+## Phase 9: SEO
 
 ### Objectives
 
@@ -309,7 +346,7 @@ The roadmap assumes the approved technology stack, website structure, design dir
 - Add richer release and artist metadata.
 - Add content performance reporting.
 
-## Phase 9: Launch
+## Phase 10: Launch
 
 ### Objectives
 
